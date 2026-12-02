@@ -1,4 +1,4 @@
-# vat-standard
+# eu-vat
 
 Use this package when you need to check that a European Union VAT identification number has the right shape, and split it into its member-state prefix and the national number. Start from `VAT.Identification`. It checks the shape only. Member-state check digits are not checked.
 

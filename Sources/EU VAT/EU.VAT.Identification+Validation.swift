@@ -1,9 +1,9 @@
-extension VAT.Identification {
+extension EU.VAT.Identification {
     /// Parses a VAT identification number, upper-casing the national number so that
     /// `NL000099998b57` and `NL000099998B57` are the same identification.
-    public init(_ text: some StringProtocol) throws(VAT.Identification.Error) {
+    public init(_ text: some StringProtocol) throws(EU.VAT.Identification.Error) {
         let prefix = String(text.prefix(2))
-        guard prefix.utf8.count == 2, let member = VAT.Identification.Prefix(rawValue: prefix) else {
+        guard prefix.utf8.count == 2, let member = EU.VAT.Identification.Prefix(rawValue: prefix) else {
             throw .invalidPrefix(prefix)
         }
         let number = text.utf8.dropFirst(2)

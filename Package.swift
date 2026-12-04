@@ -12,18 +12,22 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "VAT Standard", targets: ["VAT Standard"])
+        .library(name: "EU VAT", targets: ["EU VAT"])
     ],
-    dependencies: [],
+    dependencies: [
+        .package(url: "https://github.com/rule-codes/eu", branch: "main")
+    ],
     targets: [
         .target(
-            name: "VAT Standard",
-            dependencies: []
+            name: "EU VAT",
+            dependencies: [
+                .product(name: "EU", package: "eu")
+            ]
         ),
         .testTarget(
-            name: "VAT Standard Tests",
+            name: "EU VAT Tests",
             dependencies: [
-                .target(name: "VAT Standard")
+                .target(name: "EU VAT")
             ]
         ),
     ],

@@ -1,4 +1,4 @@
-extension VAT.Identification {
+extension EU.VAT.Identification {
     /// The VAT prefix of a member state, or of Northern Ireland.
     ///
     /// These are VAT prefixes, not ISO 3166 alpha-2 codes: Greece is `EL` where ISO 3166 has `GR`,
@@ -35,6 +35,6 @@ extension VAT.Identification {
     }
 }
 
-extension VAT.Identification.Prefix: CustomStringConvertible {
+extension EU.VAT.Identification.Prefix: CustomStringConvertible {
     public var description: String { rawValue }
 }

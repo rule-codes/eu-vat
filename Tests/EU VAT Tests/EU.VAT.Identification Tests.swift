@@ -104,3 +104,20 @@ extension `EU.VAT.Identification Tests`.Test.`Edge Case` {
         }
     }
 }
+
+extension `EU.VAT.Identification Tests`.Test.`Edge Case` {
+
+    @Test(arguments: [
+        ("GB1234567890123-", EU.VAT.Identification.Error.invalidPrefix("GB")),
+        ("NL1234567890123-", .invalidCharacter),
+        ("NL1234567890123", .invalidLength(13)),
+    ])
+    func `checks run in the order prefix, characters, length`(
+        text: String,
+        refusal: EU.VAT.Identification.Error
+    ) {
+        #expect(throws: refusal) {
+            try EU.VAT.Identification(text)
+        }
+    }
+}

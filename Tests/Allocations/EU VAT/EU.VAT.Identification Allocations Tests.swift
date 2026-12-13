@@ -4,12 +4,22 @@
     import Testing
 
     extension Allocations {
-        nonisolated(unsafe) static let identification: EU.VAT.Identification = try! EU.VAT.Identification("NL123456789B01")
+        static let identification: EU.VAT.Identification = {
+            do throws(EU.VAT.Identification.Error) {
+                return try EU.VAT.Identification("NL123456789B01")
+            } catch {
+                fatalError("\(error)")
+            }
+        }()
 
         @Test
         func `EU.VAT.Identification.init(_:) makes no allocation`() {
             Self.record("EU.VAT.Identification.init(_:)", expected: 0) {
-                Benchmark.consume(try? EU.VAT.Identification("NL123456789B01"))
+                do throws(EU.VAT.Identification.Error) {
+                    Benchmark.consume(try EU.VAT.Identification("NL123456789B01"))
+                } catch {
+                    Benchmark.consume(error)
+                }
             }
         }
 

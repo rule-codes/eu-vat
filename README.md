@@ -4,6 +4,13 @@ Use this package when you need to check that a European Union VAT identification
 
 Class: standard.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/eu-vat", branch: "main")`
+- `.product(name: "EU VAT", package: "eu-vat")`
+
 ## Products
 
 - `EU VAT` (library)

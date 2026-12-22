@@ -1,5 +1,5 @@
 extension EU.VAT.Identification {
-    @frozen public enum Prefix: String, Sendable, Hashable, CaseIterable {
+    @frozen public enum Prefix: String, Hashable, CaseIterable {
         case at = "AT"
         case be = "BE"
         case bg = "BG"

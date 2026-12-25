@@ -15,13 +15,13 @@ let package = Package(
         .library(name: "EU VAT", targets: ["EU VAT"])
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/eu", branch: "main")
+        .package(url: "https://github.com/rule-codes/eu-publications", branch: "main")
     ],
     targets: [
         .target(
             name: "EU VAT",
             dependencies: [
-                .product(name: "EU", package: "eu")
+                .product(name: "EU", package: "eu-publications")
             ]
         ),
         .testTarget(

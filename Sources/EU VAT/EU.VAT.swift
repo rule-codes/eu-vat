@@ -1,5 +1,5 @@
 public import EU
 
 extension EU {
-    @frozen public enum VAT {}
+    public enum VAT {}
 }

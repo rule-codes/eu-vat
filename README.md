@@ -1,10 +1,12 @@
 # eu-vat
 
+An independent implementation of EU VAT. Not affiliated with, endorsed by or certified by the European Union.
+
 Use this package when you need to check that a European Union VAT identification number has the right shape, and split it into its member-state prefix and the national number.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
